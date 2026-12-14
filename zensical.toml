@@ -11,7 +11,7 @@ copyright = "Copyright &copy; 2026 Friends of Toowong Cemetery Association Inc.,
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Home" = "index.md" }
+  { "FOTC Image Archive" = "index.md" }
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -53,11 +53,11 @@ features = [
 
 # logo = "assets/logo.png"
 
-# [project.theme.icon]
-# logo = "lucide/smile"
+[project.theme.icon]
+logo = "fontawesome/solid/photo-film"
 
-# [project.theme.font]
-# text = "Inter"
+[project.theme.font]
+text = "Raleway"
 # code = "Jetbrains Mono"
 
 [[project.theme.palette]]
